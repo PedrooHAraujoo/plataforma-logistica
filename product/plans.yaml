@@ -1,0 +1,27 @@
+plans:
+  essencial:
+    modules:
+      - dashboard
+      - deliveries
+      - exceptions
+
+  operacional:
+    modules:
+      - dashboard
+      - deliveries
+      - exceptions
+      - notifications
+      - evolution
+      - automations
+
+  performance:
+    modules:
+      - dashboard
+      - deliveries
+      - exceptions
+      - notifications
+      - evolution
+      - automations
+      - analytics
+      - ai
+      - advanced_routing

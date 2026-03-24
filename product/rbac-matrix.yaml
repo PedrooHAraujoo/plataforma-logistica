@@ -1,0 +1,15 @@
+roles:
+  super_admin:
+    scope: all
+
+  tenant_admin:
+    scope: own_tenant
+
+  manager:
+    scope: own_tenant
+
+  operator:
+    scope: own_tenant
+
+  viewer:
+    scope: own_tenant

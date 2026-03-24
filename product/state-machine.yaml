@@ -1,0 +1,26 @@
+statuses:
+  - created
+  - pending_dispatch
+  - in_route
+  - exception
+  - delivered
+  - cancelled
+
+transitions:
+  created:
+    - pending_dispatch
+    - cancelled
+
+  pending_dispatch:
+    - in_route
+    - cancelled
+
+  in_route:
+    - delivered
+    - exception
+    - cancelled
+
+  exception:
+    - in_route
+    - delivered
+    - cancelled

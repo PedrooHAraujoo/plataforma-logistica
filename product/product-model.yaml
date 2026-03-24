@@ -1,0 +1,146 @@
+entities:
+  tenant:
+    fields:
+      - id
+      - name
+      - slug
+      - plan_id
+      - logo_url
+      - primary_color
+      - secondary_color
+      - is_active
+      - created_at
+      - updated_at
+
+  user_profile:
+    fields:
+      - id
+      - user_id
+      - tenant_id
+      - full_name
+      - role
+      - is_active
+      - created_at
+      - updated_at
+
+  plan:
+    fields:
+      - id
+      - name
+      - code
+      - created_at
+      - updated_at
+
+  module:
+    fields:
+      - id
+      - name
+      - code
+      - created_at
+      - updated_at
+
+  tenant_module:
+    fields:
+      - id
+      - tenant_id
+      - module_id
+      - is_active
+      - created_at
+      - updated_at
+
+  order:
+    fields:
+      - id
+      - tenant_id
+      - external_id
+      - customer_name
+      - customer_phone
+      - address
+      - status
+      - created_at
+      - updated_at
+
+  delivery:
+    fields:
+      - id
+      - tenant_id
+      - order_id
+      - route_id
+      - status
+      - eta_minutes
+      - created_at
+      - updated_at
+
+  route:
+    fields:
+      - id
+      - tenant_id
+      - name
+      - status
+      - created_at
+      - updated_at
+
+  route_stop:
+    fields:
+      - id
+      - tenant_id
+      - route_id
+      - delivery_id
+      - sequence
+      - created_at
+      - updated_at
+
+  exception:
+    fields:
+      - id
+      - tenant_id
+      - delivery_id
+      - type
+      - status
+      - description
+      - created_at
+      - updated_at
+
+  proof:
+    fields:
+      - id
+      - tenant_id
+      - delivery_id
+      - file_url
+      - receiver_name
+      - latitude
+      - longitude
+      - created_at
+      - updated_at
+
+  event:
+    fields:
+      - id
+      - tenant_id
+      - type
+      - payload
+      - source
+      - created_at
+      - updated_at
+
+  integration_credential:
+    fields:
+      - id
+      - tenant_id
+      - provider
+      - base_url
+      - instance_name
+      - token
+      - is_active
+      - created_at
+      - updated_at
+
+  audit_log:
+    fields:
+      - id
+      - tenant_id
+      - action
+      - entity_name
+      - entity_id
+      - payload
+      - created_at

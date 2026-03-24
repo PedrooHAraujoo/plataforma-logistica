@@ -1,0 +1,7 @@
+- Nunca usar SUPABASE_SERVICE_ROLE_KEY no frontend
+- Toda tabela operacional deve ter tenant_id
+- Toda regra multi-tenant deve respeitar tenant_id
+- APIs externas nunca são chamadas direto do frontend
+- Lógica de negócio crítica fica em Supabase Edge Functions
+- Sempre mostrar um plano antes de editar vários arquivos
+- Organizar o projeto por domínio
